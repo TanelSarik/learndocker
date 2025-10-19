@@ -1,0 +1,10 @@
+services:
+  app:
+    # image: php:8.4-apache
+    build:
+      context: .
+      dockerfile: app.dockerfile
+    ports:
+      - 80:80
+    volumes:
+      - ./html:/var/www/html
